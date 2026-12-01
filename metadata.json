@@ -1,0 +1,6 @@
+{
+  "name": "CINEHUB - 전국 특별관 통합 가이드",
+  "description": "전국 CGV, 롯데시네마, 메가박스 특별관(IMAX, 돌비시네마, 수퍼플렉스, 4DX) 스펙 비교, 최적 명당 좌석 추천, 관람 후기 및 공식 예매 가이드",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
